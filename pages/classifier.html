@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eta-meson classifier | Sijan Regmi</title>
+  <meta name="description" content="An XGBoost model that separates eta mesons from background in simulated sPHENIX collisions.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <div class="page">
+
+    <header class="tile tile-green page-head">
+      <p class="crumb"><strong>Sijan Regmi</strong> <a href="../index.html">Back to home</a></p>
+      <div class="intro-text">
+        <h1>Eta-meson classifier</h1>
+        <p class="lede">A machine learning model that picks rare eta mesons out of a large background, tested on simulated collisions.</p>
+        <div class="buttons">
+          <a class="button button-light" href="../assets/documents/thesis/Sijan-Regmi-PhD-Thesis-2026.pdf#page=152">Read the thesis appendix</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="row">
+      <div class="stack wide">
+        <section class="tile">
+          <h2>The problem</h2>
+          <p>Eta mesons are much rarer than pions. In the usual analysis they sit on a large background, and at low momentum the signal can be hard to extract at all.</p>
+          <p>I tested whether a model could learn the difference from the photons themselves, without being given the pair mass directly.</p>
+        </section>
+        <section class="tile">
+          <h2>Before and after</h2>
+          <div class="pair"><figure class="figure">
+            <img src="../assets/images/classifier-before.png" alt="Photon pair mass before the classifier, with a wide background" width="1096" height="739" loading="lazy">
+            <figcaption>Before: the eta peak sits on a large background. The vertical axis starts at 13,000.</figcaption>
+          </figure><figure class="figure">
+            <img src="../assets/images/classifier-after.png" alt="Photon pair mass after the classifier, a clean eta peak" width="1096" height="739" loading="lazy">
+            <figcaption>After: a clean peak remains.</figcaption>
+          </figure></div>
+        </section>
+        <section class="tile">
+          <h2>How well it worked</h2>
+          <p>The test sample held 29,349 true eta signals. The model found 27,837 of them, about 95%. Of everything it labeled as signal, 99.8% was correct.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">In the test sample</th><th scope="col">Labeled signal</th><th scope="col">Labeled background</th></tr></thead>
+            <tbody><tr><th scope="row">True signal</th><td>27,837</td><td>1,512</td></tr><tr><th scope="row">True background</th><td>52</td><td>648,213</td></tr></tbody>
+          </table></div>
+        </section>
+        <section class="tile">
+          <h2>How it was built</h2>
+          <ul>
+            <li>About 15 million simulated collisions, split two to one for training and testing.</li>
+            <li>17 inputs describing the two photons, the pair, and the collision.</li>
+            <li>Settings chosen from 40 random combinations with five-fold cross-validation.</li>
+            <li>15 rounds of filtering, each removing more background.</li>
+          </ul>
+        </section>
+        <section class="tile">
+          <h2>What comes next</h2>
+          <p>These results are from simulation only, and the model was not used for the measurements in my thesis. The next step is to apply it to real collision data.</p>
+        </section>
+      </div>
+      <aside class="stack narrow follow">
+        <section class="tile">
+          <h2>At a glance</h2>
+          <dl class="facts">
+            <div><dt>Model</dt><dd>XGBoost</dd></div>
+            <div><dt>Signals found</dt><dd>About 95%</dd></div>
+            <div><dt>Tested on</dt><dd>Simulated collisions</dd></div>
+            <div><dt>Tools</dt><dd>Python, scikit-learn, pandas</dd></div>
+          </dl>
+        </section>
+        <section class="tile tile-gold">
+          <h2>Links and files</h2>
+          <ul class="links">
+            <li><a href="../assets/documents/thesis/Sijan-Regmi-PhD-Thesis-2026.pdf#page=152">Thesis, appendix A</a><span>PDF, opens at the appendix</span></li>
+            <li><a href="research.html">The measurement it supports</a><span>On this site</span></li>
+          </ul>
+        </section>
+      </aside>
+    </main>
+
+    <footer class="tile page-foot">
+      <p><a href="../index.html">Back to the home page</a></p>
+      <nav aria-label="All sections">
+        <a href="calohistviewer.html">CaloHistViewer</a>
+        <a href="calibration.html">Detector calibration</a>
+        <a href="research.html">Research with sPHENIX</a>
+        <a href="classifier.html" aria-current="page">Eta-meson classifier</a>
+        <a href="solar-filament.html">Solar filament segmentation</a>
+        <a href="biophysics.html">Biophysics research</a>
+        <a href="education.html">Education and awards</a>
+        <a href="publications.html">Publications</a>
+        <a href="skills.html">Skills</a>
+        <a href="community.html">Community</a>
+      </nav>
+    </footer>
+
+  </div>
+</body>
+</html>

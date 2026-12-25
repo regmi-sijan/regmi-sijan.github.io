@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biophysics research | Sijan Regmi</title>
+  <meta name="description" content="Sijan Regmi&#39;s biophysics research on how neurofilaments move in nerve cells.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <div class="page">
+
+    <header class="tile tile-green page-head">
+      <p class="crumb"><strong>Sijan Regmi</strong> <a href="../index.html">Back to home</a></p>
+      <div class="intro-text">
+        <h1>Biophysics research</h1>
+        <p class="lede">Why do protein filaments inside nerve cells move in sudden jumps? A model of tiny breaking bonds offers an answer.</p>
+        <div class="buttons">
+          <a class="button button-light" href="../assets/documents/talks/Sijan-Regmi-APS-March-2022-talk.pdf">See the slides (PDF)</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="row">
+      <div class="stack wide">
+        <section class="tile">
+          <h2>The puzzle</h2>
+          <p>Neurofilaments are protein strands about 10 nanometers wide. They are made in the body of a nerve cell and carried along its axon, the long fiber that sends signals.</p>
+          <p>Experiments show that they do not glide smoothly. They pause, move, and pause again.</p>
+        </section>
+        <section class="tile">
+          <h2>The idea</h2>
+          <p>Neurofilaments are packed closely together, and each has charged sidearms that can bond to its neighbors. A pulling force strains those bonds until some of them break.</p>
+          <figure class="figure">
+            <video controls muted playsinline preload="metadata" width="1200" height="516" poster="../assets/images/neurofilament-model-poster.png" aria-label="Illustration of a neurofilament sliding forward after a bond to its neighbor breaks"><source src="../assets/videos/neurofilament-model.mp4" type="video/mp4"></video>
+            <figcaption>Press play: one bond breaks (star) and the filament slides forward. This is an illustration of the model.</figcaption>
+          </figure>
+          <p>In the model, bonds form at a steady rate and break at random. The harder a bond is pulled, the more likely it is to break.</p>
+        </section>
+        <section class="tile">
+          <h2>Molecular quakes</h2>
+          <p>Most of the time the filament creeps. Now and then many bonds give way together and it jumps, much like the ground in an earthquake.</p>
+          <figure class="figure">
+            <img src="../assets/images/quake-event.png" alt="Filament position and step size over 200 seconds, with one large jump near 75 seconds" width="1200" height="750" loading="lazy">
+            <figcaption>One quake in the model. Blue bars show the size of each step, and the red line shows the position of the filament.</figcaption>
+          </figure>
+          <p>When weakly loaded bonds break, their load shifts to the bonds that remain, so small breaks can build up into a large one.</p>
+          <figure class="figure">
+            <video controls muted playsinline preload="metadata" width="1000" height="688" poster="../assets/images/force-transfer-poster.png" aria-label="Animated chart of the number of bonds and total force at each force level"><source src="../assets/videos/force-transfer.mp4" type="video/mp4"></video>
+            <figcaption>Press play: bonds (blue) and total force (red) by force per bond, as load moves to fewer, more strained bonds.</figcaption>
+          </figure>
+        </section>
+        <section class="tile">
+          <h2>Small steps are common, large ones are rare</h2>
+          <p>The sizes of the jumps follow a power law, a pattern also seen in earthquakes.</p>
+          <figure class="figure">
+            <img src="../assets/images/quake-sizes.png" alt="Number of steps against step size on logarithmic axes" width="1200" height="900" loading="lazy">
+            <figcaption>How often each step size occurs in the model. Both axes are logarithmic.</figcaption>
+          </figure>
+        </section>
+        <section class="tile">
+          <h2>Does it look like the real thing?</h2>
+          <p>The model reproduces the stop-and-go motion seen in experiments. At the time of the talk, a full statistical comparison was the next step.</p>
+          <figure class="figure">
+            <img src="../assets/images/quake-model-trace.png" alt="Position of a modeled neurofilament over five minutes, showing moves and pauses" width="1200" height="857" loading="lazy">
+            <figcaption>A modeled neurofilament over five minutes. The flat stretches are pauses.</figcaption>
+          </figure>
+        </section>
+      </div>
+      <aside class="stack narrow follow">
+        <section class="tile">
+          <h2>At a glance</h2>
+          <dl class="facts">
+            <div><dt>Field</dt><dd>Biophysics</dd></div>
+            <div><dt>When</dt><dd>During my MS at Ohio University</dd></div>
+            <div><dt>Presented</dt><dd>APS March Meeting, 2022</dd></div>
+          </dl>
+        </section>
+        <section class="tile tile-gold">
+          <h2>Links and files</h2>
+          <ul class="links">
+            <li><a href="../assets/documents/talks/Sijan-Regmi-APS-March-2022-talk.pdf">Talk slides</a><span>PDF, 7 slides</span></li>
+            <li><a href="education.html">Education and awards</a><span>On this site</span></li>
+          </ul>
+        </section>
+        <section class="tile">
+          <h2>Worked with</h2>
+          <ul class="plain-list">
+            <li>Peter Jung<span>Ohio University</span></li>
+            <li>Anthony Brown<span>Ohio State University</span></li>
+            <li>Christopher Johnson<span>Ohio University</span></li>
+          </ul>
+        </section>
+      </aside>
+    </main>
+
+    <footer class="tile page-foot">
+      <p><a href="../index.html">Back to the home page</a></p>
+      <nav aria-label="All sections">
+        <a href="calohistviewer.html">CaloHistViewer</a>
+        <a href="calibration.html">Detector calibration</a>
+        <a href="research.html">Research with sPHENIX</a>
+        <a href="classifier.html">Eta-meson classifier</a>
+        <a href="solar-filament.html">Solar filament segmentation</a>
+        <a href="biophysics.html" aria-current="page">Biophysics research</a>
+        <a href="education.html">Education and awards</a>
+        <a href="publications.html">Publications</a>
+        <a href="skills.html">Skills</a>
+        <a href="community.html">Community</a>
+      </nav>
+    </footer>
+
+  </div>
+</body>
+</html>

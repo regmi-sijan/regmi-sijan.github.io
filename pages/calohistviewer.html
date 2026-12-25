@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CaloHistViewer | Sijan Regmi</title>
+  <meta name="description" content="CaloHistViewer is a Python desktop app for checking every channel of a particle calorimeter.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <div class="page">
+
+    <header class="tile tile-green page-head">
+      <p class="crumb"><strong>Sijan Regmi</strong> <a href="../index.html">Back to home</a></p>
+      <div class="intro-text">
+        <h1>CaloHistViewer</h1>
+        <p class="lede">A desktop app for checking every channel of a particle calorimeter, one heatmap click at a time.</p>
+        <div class="buttons">
+          <a class="button button-light" href="https://github.com/regmi-sijan/CaloHistViewer">View the code</a>
+          <a class="button button-outline" href="https://github.com/regmi-sijan/CaloHistViewer/blob/main/USER_GUIDE.md">Read the user guide</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="row">
+      <div class="stack wide">
+        <section class="tile">
+          <h2>What it looks like</h2>
+          <figure class="figure">
+            <img src="../assets/images/calohistviewer.png" alt="CaloHistViewer window with a heatmap of the calorimeter on the left and one channel histogram with its fit on the right" width="1445" height="892" loading="lazy">
+            <figcaption>One channel pinned for inspection. The map shows the fitted pion mass in every tower. The histogram on the right is the data and fit behind a single tower.</figcaption>
+          </figure>
+        </section>
+        <section class="tile">
+          <h2>Why I built it</h2>
+          <p>The sPHENIX electromagnetic calorimeter has 24,576 towers. Calibrating it leaves a histogram and a fit for each one, far too many to open by hand.</p>
+          <p>CaloHistViewer puts all of them on one map. A tower that looks wrong stands out by color, and its histogram is one hover away.</p>
+        </section>
+        <section class="tile">
+          <h2>What you can do with it</h2>
+          <ul>
+            <li>Map the fitted pion mass or the peak width across the whole detector.</li>
+            <li>Hover over a tower to see its histogram with the fitted curve on top.</li>
+            <li>Double-click to pin a tower while you move the mouse elsewhere.</li>
+            <li>Drag to zoom into a region, or set the color range yourself.</li>
+            <li>Spot empty towers and failed fits, which stay white instead of getting a misleading color.</li>
+          </ul>
+        </section>
+        <section class="tile">
+          <h2>How it stays quick</h2>
+          <p>Reading and mapping the file runs in the background, so the window never freezes. Results are saved next to the data file, which makes reopening it nearly instant.</p>
+        </section>
+      </div>
+      <aside class="stack narrow follow">
+        <section class="tile">
+          <h2>At a glance</h2>
+          <dl class="facts">
+            <div><dt>Language</dt><dd>Python</dd></div>
+            <div><dt>Built with</dt><dd>Tkinter, Matplotlib, NumPy, uproot</dd></div>
+            <div><dt>Reads</dt><dd>ROOT histogram files</dd></div>
+            <div><dt>Detector grid</dt><dd>96 × 256 towers</dd></div>
+          </dl>
+        </section>
+        <section class="tile tile-gold">
+          <h2>Links and files</h2>
+          <ul class="links">
+            <li><a href="https://github.com/regmi-sijan/CaloHistViewer">Source code</a><span>GitHub</span></li>
+            <li><a href="https://github.com/regmi-sijan/CaloHistViewer/blob/main/USER_GUIDE.md">User guide</a><span>GitHub</span></li>
+            <li><a href="calibration.html">The calibration it supports</a><span>On this site</span></li>
+          </ul>
+        </section>
+      </aside>
+    </main>
+
+    <footer class="tile page-foot">
+      <p><a href="../index.html">Back to the home page</a></p>
+      <nav aria-label="All sections">
+        <a href="calohistviewer.html" aria-current="page">CaloHistViewer</a>
+        <a href="calibration.html">Detector calibration</a>
+        <a href="research.html">Research with sPHENIX</a>
+        <a href="classifier.html">Eta-meson classifier</a>
+        <a href="solar-filament.html">Solar filament segmentation</a>
+        <a href="biophysics.html">Biophysics research</a>
+        <a href="education.html">Education and awards</a>
+        <a href="publications.html">Publications</a>
+        <a href="skills.html">Skills</a>
+        <a href="community.html">Community</a>
+      </nav>
+    </footer>
+
+  </div>
+</body>
+</html>

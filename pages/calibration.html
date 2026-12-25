@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Detector calibration | Sijan Regmi</title>
+  <meta name="description" content="How Sijan Regmi used neutral pions to calibrate the sPHENIX electromagnetic calorimeter.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <div class="page">
+
+    <header class="tile tile-green page-head">
+      <p class="crumb"><strong>Sijan Regmi</strong> <a href="../index.html">Back to home</a></p>
+      <div class="intro-text">
+        <h1>Detector calibration</h1>
+        <p class="lede">Using a particle of known mass as a ruler to correct 24,576 calorimeter towers.</p>
+        <div class="buttons">
+          <a class="button button-light" href="../assets/documents/thesis/Sijan-Regmi-PhD-Thesis-2026.pdf#page=73">Read the thesis chapter</a>
+          <a class="button button-outline" href="calohistviewer.html">See CaloHistViewer</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="row">
+      <div class="stack wide">
+        <section class="tile">
+          <h2>The idea</h2>
+          <p>A neutral pion decays almost instantly, usually into two photons. The calorimeter measures both, and their energies and angle give back the mass of the pion.</p>
+          <p>That mass is known very precisely. If a tower gives the wrong answer, its energy reading is off, and the size of the error says how to correct it.</p>
+          <figure class="figure">
+            <img src="../assets/images/calibration-map.png" alt="Map of reconstructed pion mass across the sPHENIX calorimeter" width="1243" height="718" loading="lazy">
+            <figcaption>Reconstructed pion mass in each tower for 2024 proton–proton data, after the first pass. White areas are towers left out of the analysis.</figcaption>
+          </figure>
+        </section>
+        <section class="tile">
+          <h2>How the calibration works</h2>
+          <ol>
+            <li>Pair up photon clusters in each collision and compute the mass of every pair.</li>
+            <li>Fit the pion peak separately for each tower.</li>
+            <li>Compare the peak with the target mass and correct the tower.</li>
+            <li>Repeat until the peak stops moving. The 2024 proton–proton data took six passes.</li>
+          </ol>
+          <figure class="figure">
+            <img src="../assets/images/calibration-constants.png" alt="Histogram of calibration constants for all calorimeter towers" width="1287" height="911" loading="lazy">
+            <figcaption>Final calibration constants for the 2024 proton–proton data. Each entry is one tower.</figcaption>
+          </figure>
+        </section>
+        <section class="tile">
+          <h2>Towers that resist calibration</h2>
+          <p>Some towers pass every quality check but never give a reliable pion peak. My analysis flagged 209 of these and left them out, along with towers already known to be dead, cold or hot. In total, 532 of the 24,576 towers were excluded.</p>
+          <figure class="figure">
+            <img src="../assets/images/tower-status.png" alt="Map of calorimeter tower status" width="1221" height="706" loading="lazy">
+            <figcaption>Tower status for the 2024 proton–proton data. The large green area is usable. Black marks dead, cold or hot towers, and red marks the hard-to-calibrate ones.</figcaption>
+          </figure>
+        </section>
+        <section class="tile">
+          <h2>Where it stands</h2>
+          <p>The initial calibrations for the 2024 proton–proton data and the 2026 oxygen–oxygen data are complete, released, and used in other sPHENIX analyses. The 2023 gold–gold data had fewer events, so towers were calibrated in groups.</p>
+          <p>The final energy scale still depends on the experiment's tracking software. The method itself was developed within the Ohio University group, and my work focused on putting it into practice.</p>
+        </section>
+      </div>
+      <aside class="stack narrow follow">
+        <section class="tile">
+          <h2>At a glance</h2>
+          <dl class="facts">
+            <div><dt>Towers</dt><dd>24,576</dd></div>
+            <div><dt>Excluded</dt><dd>532</dd></div>
+            <div><dt>Passes</dt><dd>6</dd></div>
+            <div><dt>Collisions</dt><dd>Gold, proton and oxygen</dd></div>
+          </dl>
+        </section>
+        <section class="tile tile-gold">
+          <h2>Links and files</h2>
+          <ul class="links">
+            <li><a href="../assets/documents/thesis/Sijan-Regmi-PhD-Thesis-2026.pdf#page=73">Thesis, chapter 4</a><span>PDF, opens at the chapter</span></li>
+            <li><a href="https://etd.ohiolink.edu/acprod/odb_etd/r/etd/search/10?p10_accession_num=ohiou1787138213251974">Thesis record</a><span>OhioLINK</span></li>
+            <li><a href="calohistviewer.html">CaloHistViewer</a><span>The tool I built to check it</span></li>
+            <li><a href="../assets/documents/talks/Sijan-Regmi-DNP-2024-talk.pdf">2024 talk slides</a><span>PDF, 13 slides</span></li>
+          </ul>
+        </section>
+        <section class="tile">
+          <h2>Presented at</h2>
+          <p>APS Division of Nuclear Physics meeting, 2024 (<a href="../assets/documents/talks/Sijan-Regmi-DNP-2024-talk.pdf">slides</a>)</p>
+          <p>Quark Matter, 2023 (poster, with J. Bryan and J. E. Frantz)</p>
+        </section>
+      </aside>
+    </main>
+
+    <footer class="tile page-foot">
+      <p><a href="../index.html">Back to the home page</a></p>
+      <nav aria-label="All sections">
+        <a href="calohistviewer.html">CaloHistViewer</a>
+        <a href="calibration.html" aria-current="page">Detector calibration</a>
+        <a href="research.html">Research with sPHENIX</a>
+        <a href="classifier.html">Eta-meson classifier</a>
+        <a href="solar-filament.html">Solar filament segmentation</a>
+        <a href="biophysics.html">Biophysics research</a>
+        <a href="education.html">Education and awards</a>
+        <a href="publications.html">Publications</a>
+        <a href="skills.html">Skills</a>
+        <a href="community.html">Community</a>
+      </nav>
+    </footer>
+
+  </div>
+</body>
+</html>

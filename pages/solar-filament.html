@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solar filament segmentation | Sijan Regmi</title>
+  <meta name="description" content="Sijan Regmi&#39;s entry to the 2026 Solar Filament Segmentation Challenge on Kaggle.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <div class="page">
+
+    <header class="tile tile-green page-head">
+      <p class="crumb"><strong>Sijan Regmi</strong> <a href="../index.html">Back to home</a></p>
+      <div class="intro-text">
+        <h1>Solar filament segmentation</h1>
+        <p class="lede">Teaching a model to trace dark threads of plasma on the Sun, for a 2026 Kaggle challenge.</p>
+        <div class="buttons">
+          <a class="button button-light" href="../assets/documents/reports/solar-filament-report.pdf">Read the report (PDF)</a>
+          <a class="button button-outline" href="https://github.com/regmi-sijan/solar-filament-segmentation-2026">View the code</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="row">
+      <div class="stack wide">
+        <section class="tile">
+          <h2>Why filaments matter</h2>
+          <p>A solar filament is a long strand of cool, dense plasma held above the Sun by magnetic fields. When one erupts, it can help launch a burst of material that disturbs satellites, communications and power grids.</p>
+          <p>The challenge was to outline every filament in full-disk images of the Sun automatically.</p>
+        </section>
+        <section class="tile">
+          <h2>How the method improved</h2>
+          <p>I started with classical image processing and moved to neural networks. The last step learned which outlines to keep.</p>
+          <ul class="bars" aria-label="Validation score by version">
+            <li><span class="bar-name">Classical image processing</span><span class="bar-track"><span class="bar-fill" style="width: 36%"></span></span><span class="bar-value">0.18</span></li>
+            <li><span class="bar-name">One neural network</span><span class="bar-track"><span class="bar-fill" style="width: 82%"></span></span><span class="bar-value">0.41</span></li>
+            <li><span class="bar-name">Two networks combined</span><span class="bar-track"><span class="bar-fill" style="width: 85%"></span></span><span class="bar-value">0.43</span></li>
+            <li class="best"><span class="bar-name">Learned outline selection</span><span class="bar-track"><span class="bar-fill" style="width: 88%"></span></span><span class="bar-value">0.44</span></li>
+          </ul>
+          <p class="note">Validation score (panoptic quality) on 139 images held back from training. Higher is better, and 1 is perfect.</p>
+        </section>
+        <section class="tile">
+          <h2>The final entry</h2>
+          <p>For the final entry I retrained the networks on all 707 labeled images. It scored 0.38 on the public leaderboard and placed 359th of 1,458 teams.</p>
+          <p>Images taken on the same date were always kept together, so the validation score was not inflated by near-identical pictures.</p>
+        </section>
+        <section class="tile">
+          <h2>Other machine learning projects</h2>
+          <ul>
+            <li><a href="https://github.com/regmi-sijan/house-prices-advanced-regression">House price prediction</a>: a blend of regression models that ranked 347th of 4,615 on Kaggle when submitted in December 2026.</li>
+            <li><a href="https://github.com/regmi-sijan/oxford-pet-breed-classifier">Pet breed classifier</a>: names the right breed first for 88% of 3,669 test photos, across 37 breeds.</li>
+            <li><a href="https://github.com/regmi-sijan/llm-classification-finetuning">Chatbot preference prediction</a>: predicts which of two chatbot answers people prefer.</li>
+          </ul>
+        </section>
+      </div>
+      <aside class="stack narrow follow">
+        <section class="tile">
+          <h2>At a glance</h2>
+          <dl class="facts">
+            <div><dt>Final place</dt><dd>359th of 1,458 teams</dd></div>
+            <div><dt>Public score</dt><dd>0.38</dd></div>
+            <div><dt>Training images</dt><dd>707</dd></div>
+            <div><dt>Networks</dt><dd>U-Net with ResNet34 and ResNet50</dd></div>
+          </dl>
+        </section>
+        <section class="tile tile-gold">
+          <h2>Links and files</h2>
+          <ul class="links">
+            <li><a href="../assets/documents/reports/solar-filament-report.pdf">Technical report</a><span>PDF, 4 pages</span></li>
+            <li><a href="../assets/documents/reports/solar-filament-overview.pdf">One-page overview</a><span>PDF, 1 page</span></li>
+            <li><a href="https://github.com/regmi-sijan/solar-filament-segmentation-2026">Source code</a><span>GitHub</span></li>
+            <li><a href="https://www.kaggle.com/code/sijanregmi/solar-filament-cpu-baseline-reproducible">Baseline notebook</a><span>Kaggle</span></li>
+            <li><a href="https://www.kaggle.com/competitions/filament-segmentation-2026">The competition</a><span>Kaggle</span></li>
+            <li><a href="https://www.kaggle.com/sijanregmi">My Kaggle profile</a></li>
+          </ul>
+        </section>
+      </aside>
+    </main>
+
+    <footer class="tile page-foot">
+      <p><a href="../index.html">Back to the home page</a></p>
+      <nav aria-label="All sections">
+        <a href="calohistviewer.html">CaloHistViewer</a>
+        <a href="calibration.html">Detector calibration</a>
+        <a href="research.html">Research with sPHENIX</a>
+        <a href="classifier.html">Eta-meson classifier</a>
+        <a href="solar-filament.html" aria-current="page">Solar filament segmentation</a>
+        <a href="biophysics.html">Biophysics research</a>
+        <a href="education.html">Education and awards</a>
+        <a href="publications.html">Publications</a>
+        <a href="skills.html">Skills</a>
+        <a href="community.html">Community</a>
+      </nav>
+    </footer>
+
+  </div>
+</body>
+</html>
